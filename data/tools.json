@@ -1,0 +1,164 @@
+{
+  "checked": "2026-12-03",
+  "categories": [
+    { "id": "daily", "icon": "🎥", "en": "Video: free credits that refresh every day", "ar": "فيديو: كريدت بيتجدد كل يوم" },
+    { "id": "monthly", "icon": "📅", "en": "Video: free credits that refresh every month", "ar": "فيديو: كريدت بيتجدد كل شهر" },
+    { "id": "once", "icon": "🎁", "en": "Video: one-time free credits", "ar": "فيديو: كريدت مرة واحدة" },
+    { "id": "app", "icon": "📱", "en": "Video: free inside an app", "ar": "فيديو: ببلاش جوه تطبيق" },
+    { "id": "local", "icon": "💻", "en": "Unlimited: run it on your own computer", "ar": "من غير حدود: على جهازك" },
+    { "id": "images", "icon": "🖼️", "en": "Images: free starting frames", "ar": "صور: أول فريم ببلاش" },
+    { "id": "gone", "icon": "❌", "en": "Not free anymore", "ar": "ماعادش ببلاش" }
+  ],
+  "tools": [
+    {
+      "id": "google-flow", "name": "Google Flow", "url": "https://labs.google/flow", "category": "daily", "status": "official",
+      "source": "https://support.google.com/flow/answer/16526234", "checked": "2026-12-03",
+      "allowance": { "en": "50 credits/day", "ar": "50 كريدت في اليوم" },
+      "notes": {
+        "en": "Only for Veo 3.1 Lite, Fast and Quality. Refresh starts with your first generation of the day; unused credits don't roll over. Upgrading removes them. Lite ≈ 10 credits, so ~5 short clips a day. 18+ only.",
+        "ar": "لـ Veo 3.1 Lite و Fast و Quality بس. اللي مااستخدمتوش مش بيترحّل. Lite تقريباً 10 كريدت، يعني حوالي 5 كليبات قصيرة في اليوم. +18 بس."
+      }
+    },
+    {
+      "id": "dreamina", "name": "Dreamina", "url": "https://dreamina.capcut.com", "category": "daily", "status": "official",
+      "source": "https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq", "checked": "2026-12-03",
+      "allowance": { "en": "~120 credits/day (US); reported UK 105, Australia/Japan/Indonesia 225", "ar": "حوالي 120 في اليوم (أمريكا)، وبيختلف من بلد للتانية" },
+      "notes": {
+        "en": "Seedance models (CapCut / ByteDance). Watermark-free download is paid. Not every free account gets every Seedance 2.5 mode.",
+        "ar": "موديلات Seedance. التحميل من غير علامة مائية مدفوع."
+      }
+    },
+    {
+      "id": "pixverse", "name": "PixVerse", "url": "https://pixverse.ai", "category": "daily", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "90 at sign-up + ~60/day", "ar": "90 أول ما تسجل + حوالي 60 في اليوم" },
+      "notes": { "en": "~1–2 short clips a day. Watermarked, low resolution, no commercial use.", "ar": "كليب أو اتنين في اليوم، بعلامة مائية وجودة قليلة، ومن غير استخدام تجاري." }
+    },
+    {
+      "id": "kling", "name": "Kling", "url": "https://klingai.com", "category": "daily", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "66 credits", "ar": "66 كريدت" },
+      "notes": { "en": "Sources disagree on whether they refresh daily or monthly. 5 s max, watermarked. ~2 standard clips.", "ar": "المصادر مختلفة: بيتجددوا كل يوم ولا كل شهر. أقصى مدة 5 ثواني وبعلامة مائية." }
+    },
+    {
+      "id": "google-vids", "name": "Google Vids", "url": "https://vids.google.com", "category": "monthly", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "6 generations/month", "ar": "6 فيديوهات في الشهر" },
+      "notes": { "en": "Personal Google accounts, Gemini Omni Flash model.", "ar": "لحسابات جوجل الشخصية." }
+    },
+    {
+      "id": "luma", "name": "Luma Dream Machine", "url": "https://lumalabs.ai/dream-machine", "category": "monthly", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "~8 draft generations/month", "ar": "حوالي 8 مسودات في الشهر" },
+      "notes": { "en": "Ray3 model. 720p max, watermarked, non-commercial.", "ar": "موديل Ray3، أقصاه 720p، بعلامة مائية." }
+    },
+    {
+      "id": "vidu", "name": "Vidu", "url": "https://www.vidu.com", "category": "monthly", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "~80 credits/month + off-peak free mode", "ar": "حوالي 80 كريدت في الشهر" },
+      "notes": { "en": "540–720p, watermarked. Users report the daily login bonus was removed.", "ar": "بعلامة مائية. ناس بتقول إن بونص الدخول اليومي اتشال." }
+    },
+    {
+      "id": "runway", "name": "Runway", "url": "https://runway.com", "category": "once", "status": "official",
+      "source": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details", "checked": "2026-12-03",
+      "allowance": { "en": "125 credits, once", "ar": "125 كريدت مرة واحدة" },
+      "notes": { "en": "No refresh. Does not include Gen-4.5. Watermarked.", "ar": "مش بيتجددوا، ومش بيشتغلوا على Gen-4.5." }
+    },
+    {
+      "id": "hailuo", "name": "Hailuo (MiniMax)", "url": "https://hailuoai.video", "category": "once", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "~150–200 welcome credits", "ar": "حوالي 150–200 كريدت ترحيب" },
+      "notes": { "en": "Reported to expire after ~3 days, so use them right away. 720p, watermarked.", "ar": "بيقولوا إنهم بيخلصوا بعد 3 أيام تقريباً، فاستخدمهم على طول." }
+    },
+    {
+      "id": "higgsfield", "name": "Higgsfield", "url": "https://higgsfield.ai", "category": "once", "status": "official",
+      "source": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include", "checked": "2026-12-03",
+      "allowance": { "en": "0 credits/month on the free plan", "ar": "0 كريدت في الشهر على الخطة المجانية" },
+      "notes": { "en": "Free generations come from promos (e.g. free tries of new models). Watermark, 1 job at a time.", "ar": "الفيديوهات المجانية بتيجي من العروض، زي تجربة موديل جديد ببلاش." }
+    },
+    {
+      "id": "meta-vibes", "name": "Meta AI Vibes", "url": "https://ai.meta.com/vibes/", "category": "app", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "Free, limits not published", "ar": "ببلاش، والحدود مش معلنة" },
+      "notes": { "en": "In the Meta AI app and meta.ai. Share straight to Instagram/Facebook Reels. A paid tier has been reported.", "ar": "جوه تطبيق Meta AI، وتنزّله على ريلز إنستجرام وفيسبوك على طول." }
+    },
+    {
+      "id": "wan", "name": "Wan 2.2", "url": "https://github.com/Wan-Video/Wan2.2", "category": "local", "status": "official",
+      "source": "https://github.com/Wan-Video/Wan2.2", "checked": "2026-12-03",
+      "allowance": { "en": "Unlimited · ~16 GB VRAM", "ar": "من غير حدود · حوالي 16 جيجا VRAM" },
+      "notes": { "en": "Apache 2.0, truly open. Best all-round local model. Easiest via ComfyUI.", "ar": "Apache 2.0، مفتوح بجد. أحسن موديل محلي عموماً." }
+    },
+    {
+      "id": "ltx", "name": "LTX-2.3", "url": "https://github.com/Lightricks/LTX-Video", "category": "local", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "Unlimited · 32 GB (distilled)", "ar": "من غير حدود · 32 جيجا" },
+      "notes": { "en": "Free under $10M yearly revenue. Fast, makes audio + video together.", "ar": "ببلاش لو دخلك أقل من 10 مليون دولار في السنة. بيعمل صوت وفيديو مع بعض." }
+    },
+    {
+      "id": "hunyuan", "name": "HunyuanVideo 1.5", "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5", "category": "local", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "Unlimited · ~24 GB VRAM", "ar": "من غير حدود · حوالي 24 جيجا" },
+      "notes": { "en": "Custom Tencent license, excludes EU/UK/South Korea. Most cinematic look.", "ar": "رخصة Tencent خاصة. أكتر شكل سينمائي." }
+    },
+    {
+      "id": "gemini", "name": "Gemini (Nano Banana)", "url": "https://gemini.google.com", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "~8–20 images/day", "ar": "حوالي 8–20 صورة في اليوم" },
+      "notes": { "en": "Best free quality. Google lowered the cap in 2026, so numbers vary.", "ar": "أحسن جودة ببلاش." }
+    },
+    {
+      "id": "leonardo", "name": "Leonardo", "url": "https://leonardo.ai", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "150 tokens/day (~18–35 images)", "ar": "150 توكن في اليوم" },
+      "notes": { "en": "No commercial use on free.", "ar": "من غير استخدام تجاري." }
+    },
+    {
+      "id": "bing", "name": "Bing Image Creator", "url": "https://www.bing.com/images/create", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "~15/day", "ar": "حوالي 15 في اليوم" },
+      "notes": { "en": "Lowered from 25 in May 2026.", "ar": "" }
+    },
+    {
+      "id": "ideogram", "name": "Ideogram", "url": "https://ideogram.ai", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "Small daily/weekly credits", "ar": "كريدت قليل" },
+      "notes": { "en": "Best free tool for text inside images.", "ar": "أحسن أداة للكلام جوه الصورة." }
+    },
+    {
+      "id": "chatgpt", "name": "ChatGPT", "url": "https://chatgpt.com", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "A few images a day", "ar": "كام صورة في اليوم" },
+      "notes": { "en": "Great prompt accuracy and text.", "ar": "دقيق في تنفيذ البرومبت." }
+    },
+    {
+      "id": "meta-ai", "name": "Meta AI", "url": "https://meta.ai", "category": "images", "status": "reported",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "Free", "ar": "ببلاش" },
+      "notes": { "en": "Watermarked.", "ar": "بعلامة مائية." }
+    },
+    {
+      "id": "flux", "name": "FLUX (local)", "url": "https://github.com/black-forest-labs/flux", "category": "images", "status": "official",
+      "source": "https://github.com/black-forest-labs/flux", "checked": "2026-12-03",
+      "allowance": { "en": "Unlimited", "ar": "من غير حدود على جهازك" },
+      "notes": { "en": "Runs on your GPU. Check the license of the exact model.", "ar": "" }
+    },
+    {
+      "id": "sora", "name": "Sora app (OpenAI)", "url": "", "category": "gone", "status": "gone",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "—", "ar": "—" },
+      "notes": { "en": "Free generations were cut from 30 to 6 a day, then the web and app were reported shut down on 2026-04-26.", "ar": "الفيديوهات المجانية نزلت من 30 لـ 6 في اليوم، وبعدين اتقال إن التطبيق قفل يوم 2026-04-26." }
+    },
+    {
+      "id": "grok", "name": "Grok Imagine (xAI)", "url": "", "category": "gone", "status": "gone",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "—", "ar": "—" },
+      "notes": { "en": "Free tier lost image and video generation on 2026-03-19 (reported). Video needs SuperGrok.", "ar": "الخطة المجانية اتشال منها الفيديو يوم 2026-03-19 حسب التقارير." }
+    },
+    {
+      "id": "gemini-video", "name": "Gemini app (video)", "url": "", "category": "gone", "status": "gone",
+      "source": "", "checked": "2026-12-03",
+      "allowance": { "en": "—", "ar": "—" },
+      "notes": { "en": "No free Veo video in the Gemini app itself. Use Google Flow or Google Vids instead.", "ar": "مفيش فيديو Veo ببلاش جوه تطبيق Gemini نفسه. استخدم Google Flow أو Google Vids." }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Thanks for keeping this list honest. Free tiers change fast, so every change nee
 
 ## Update a row or add a tool
 
-1. Edit `README.md` (and `README.ar.md` if you can; if not, we'll translate).
+1. Edit `data/tools.json` (add the Arabic text if you can; if not, we'll translate), then run `node scripts/build.mjs` to rebuild both READMEs. Don't edit the tool tables in the READMEs by hand.
 2. In your PR description, include:
    - **Link** to the official pricing or help page (or a screenshot from your own account)
    - **Date you checked** (YYYY-MM-DD)

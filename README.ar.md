@@ -4,7 +4,7 @@
 
 **كل أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومكتوب عليها التاريخ، ومن غير لينكات أفلييت.**
 
-[English](README.md) · آخر مراجعة كاملة: **2026-12-03** · [حاجة اتغيرت؟ ابعت PR](CONTRIBUTING.md)
+🌐 **[افتح الموقع](https://abdureda1999-ai.github.io/awesome-free-ai-video/)** · [English](README.md) · آخر مراجعة كاملة: **2026-12-03** · [حاجة اتغيرت؟ ابعت PR](CONTRIBUTING.md)
 
 العروض المجانية بتتغير كل كام أسبوع، فكل سطر مكتوب جنبه إحنا متأكدين قد إيه:
 
@@ -25,12 +25,13 @@
 
 ---
 
+<!-- TOOLS:START -->
 ## 🎥 فيديو: كريدت بيتجدد كل يوم
 
 | الأداة | المجاني | تعرف إيه | الحالة |
 |---|---|---|---|
-| [Google Flow](https://labs.google/flow) | **50 كريدت في اليوم** | لـ Veo 3.1 Lite و Fast و Quality بس. اللي مااستخدمتوش مش بيترحّل. Lite تقريباً 10 كريدت، يعني حوالي 5 كليبات قصيرة في اليوم. +18 بس. | ✅ [صفحة المساعدة](https://support.google.com/flow/answer/16526234) |
-| [Dreamina](https://dreamina.capcut.com) (CapCut) | **حوالي 120 في اليوم** (أمريكا) | موديلات Seedance. التحميل من غير علامة مائية مدفوع. | ✅ [الأسئلة الشائعة](https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq) |
+| [Google Flow](https://labs.google/flow) | **50 كريدت في اليوم** | لـ Veo 3.1 Lite و Fast و Quality بس. اللي مااستخدمتوش مش بيترحّل. Lite تقريباً 10 كريدت، يعني حوالي 5 كليبات قصيرة في اليوم. +18 بس. | ✅ [المصدر](https://support.google.com/flow/answer/16526234) |
+| [Dreamina](https://dreamina.capcut.com) | **حوالي 120 في اليوم (أمريكا)، وبيختلف من بلد للتانية** | موديلات Seedance. التحميل من غير علامة مائية مدفوع. | ✅ [المصدر](https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq) |
 | [PixVerse](https://pixverse.ai) | **90 أول ما تسجل + حوالي 60 في اليوم** | كليب أو اتنين في اليوم، بعلامة مائية وجودة قليلة، ومن غير استخدام تجاري. | ⚠️ |
 | [Kling](https://klingai.com) | **66 كريدت** | المصادر مختلفة: بيتجددوا كل يوم ولا كل شهر. أقصى مدة 5 ثواني وبعلامة مائية. | ⚠️ |
 
@@ -46,50 +47,52 @@
 
 | الأداة | المجاني | تعرف إيه | الحالة |
 |---|---|---|---|
-| [Runway](https://runway.com) | **125 كريدت مرة واحدة** | مش بيتجددوا، ومش بيشتغلوا على Gen-4.5. | ✅ [صفحة المساعدة](https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details) |
-| [Hailuo](https://hailuoai.video) | **حوالي 150–200 كريدت ترحيب** | بيقولوا إنهم بيخلصوا بعد 3 أيام تقريباً، فاستخدمهم على طول. | ⚠️ |
-| [Higgsfield](https://higgsfield.ai) | **0 كريدت في الشهر** على الخطة المجانية | الفيديوهات المجانية بتيجي من العروض، زي تجربة موديل جديد ببلاش. | ✅ [صفحة المساعدة](https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include) |
+| [Runway](https://runway.com) | **125 كريدت مرة واحدة** | مش بيتجددوا، ومش بيشتغلوا على Gen-4.5. | ✅ [المصدر](https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details) |
+| [Hailuo (MiniMax)](https://hailuoai.video) | **حوالي 150–200 كريدت ترحيب** | بيقولوا إنهم بيخلصوا بعد 3 أيام تقريباً، فاستخدمهم على طول. | ⚠️ |
+| [Higgsfield](https://higgsfield.ai) | **0 كريدت في الشهر على الخطة المجانية** | الفيديوهات المجانية بتيجي من العروض، زي تجربة موديل جديد ببلاش. | ✅ [المصدر](https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include) |
 
 ## 📱 فيديو: ببلاش جوه تطبيق
 
 | الأداة | المجاني | تعرف إيه | الحالة |
 |---|---|---|---|
-| [Meta AI Vibes](https://ai.meta.com/vibes/) | ببلاش، والحدود مش معلنة | جوه تطبيق Meta AI، وتنزّله على ريلز إنستجرام وفيسبوك على طول. | ⚠️ |
-
-## ❌ ماعادش ببلاش
-
-| الأداة | اللي حصل |
-|---|---|
-| Sora | الفيديوهات المجانية نزلت من 30 لـ 6 في اليوم، وبعدين اتقال إن التطبيق قفل يوم **2026-04-26**. |
-| Grok Imagine | الخطة المجانية اتشال منها الفيديو يوم **2026-03-19** حسب التقارير. |
-| تطبيق Gemini (فيديو) | مفيش فيديو Veo ببلاش جوه تطبيق Gemini نفسه. استخدم Google Flow أو Google Vids. |
-
----
+| [Meta AI Vibes](https://ai.meta.com/vibes/) | **ببلاش، والحدود مش معلنة** | جوه تطبيق Meta AI، وتنزّله على ريلز إنستجرام وفيسبوك على طول. | ⚠️ |
 
 ## 💻 من غير حدود: على جهازك
 
 ببلاش على طول، من غير علامة مائية، ومن غير ما ترفع حاجة. محتاج كارت شاشة NVIDIA، وأسهل طريقة [ComfyUI](https://github.com/comfyanonymous/ComfyUI).
 
-| الموديل | VRAM | الرخصة | أحسن في |
+| الأداة | المجاني | تعرف إيه | الحالة |
 |---|---|---|---|
-| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | حوالي 16 جيجا | Apache 2.0، مفتوح بجد | أحسن موديل محلي عموماً |
-| [LTX-2.3](https://github.com/Lightricks/LTX-Video) | 32 جيجا | ببلاش لو دخلك أقل من 10 مليون دولار في السنة | سريع، **وبيعمل صوت وفيديو مع بعض** |
-| [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | حوالي 24 جيجا | رخصة Tencent خاصة | أكتر شكل سينمائي |
-
----
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | **من غير حدود · حوالي 16 جيجا VRAM** | Apache 2.0، مفتوح بجد. أحسن موديل محلي عموماً. | ✅ [المصدر](https://github.com/Wan-Video/Wan2.2) |
+| [LTX-2.3](https://github.com/Lightricks/LTX-Video) | **من غير حدود · 32 جيجا** | ببلاش لو دخلك أقل من 10 مليون دولار في السنة. بيعمل صوت وفيديو مع بعض. | ⚠️ |
+| [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | **من غير حدود · حوالي 24 جيجا** | رخصة Tencent خاصة. أكتر شكل سينمائي. | ⚠️ |
 
 ## 🖼️ صور: أول فريم ببلاش
 
 تحويل الصورة لفيديو غالباً أحسن من الكتابة لفيديو. اعمل أول فريم ببلاش، وبعدين حركه.
 
-| الأداة | المجاني | تعرف إيه |
-|---|---|---|
-| [Gemini](https://gemini.google.com) (Nano Banana) | **حوالي 8–20 صورة في اليوم** | أحسن جودة ببلاش |
-| [Leonardo](https://leonardo.ai) | **150 توكن في اليوم** | من غير استخدام تجاري |
-| [Bing Image Creator](https://www.bing.com/images/create) | **حوالي 15 في اليوم** | |
-| [Ideogram](https://ideogram.ai) | كريدت قليل | أحسن أداة للـ **كلام جوه الصورة** |
-| [ChatGPT](https://chatgpt.com) | كام صورة في اليوم | دقيق في تنفيذ البرومبت |
-| [FLUX](https://github.com/black-forest-labs/flux) | من غير حدود على جهازك | |
+| الأداة | المجاني | تعرف إيه | الحالة |
+|---|---|---|---|
+| [Gemini (Nano Banana)](https://gemini.google.com) | **حوالي 8–20 صورة في اليوم** | أحسن جودة ببلاش. | ⚠️ |
+| [Leonardo](https://leonardo.ai) | **150 توكن في اليوم** | من غير استخدام تجاري. | ⚠️ |
+| [Bing Image Creator](https://www.bing.com/images/create) | **حوالي 15 في اليوم** | Lowered from 25 in May 2026. | ⚠️ |
+| [Ideogram](https://ideogram.ai) | **كريدت قليل** | أحسن أداة للكلام جوه الصورة. | ⚠️ |
+| [ChatGPT](https://chatgpt.com) | **كام صورة في اليوم** | دقيق في تنفيذ البرومبت. | ⚠️ |
+| [Meta AI](https://meta.ai) | **ببلاش** | بعلامة مائية. | ⚠️ |
+| [FLUX (local)](https://github.com/black-forest-labs/flux) | **من غير حدود على جهازك** | Runs on your GPU. Check the license of the exact model. | ✅ [المصدر](https://github.com/black-forest-labs/flux) |
+
+## ❌ ماعادش ببلاش
+
+| الأداة | اللي حصل |
+|---|---|
+| Sora app (OpenAI) | الفيديوهات المجانية نزلت من 30 لـ 6 في اليوم، وبعدين اتقال إن التطبيق قفل يوم 2026-04-26. |
+| Grok Imagine (xAI) | الخطة المجانية اتشال منها الفيديو يوم 2026-03-19 حسب التقارير. |
+| Gemini app (video) | مفيش فيديو Veo ببلاش جوه تطبيق Gemini نفسه. استخدم Google Flow أو Google Vids. |
+
+## 🆕 آخر التحديثات
+
+- **2026-12-03**: الليستة نزلت: 21 أداة ببلاش متراجعة بإيدينا (فيديو، وموديلات على جهازك، وصور)، و3 ماعادوش ببلاش.
+<!-- TOOLS:END -->
 
 ---
 
