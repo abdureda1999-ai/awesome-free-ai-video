@@ -54,6 +54,16 @@ bdi{unicode-bidi:isolate;direction:ltr}
 ul.log{list-style:none}
 ul.log li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
 ul.log bdi{color:var(--slate);font-size:12px;padding-top:2px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;padding:10px 16px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}
+.cta a:hover{text-decoration:none;border-color:var(--blue);color:var(--blue)}
+.cta a.star{background:var(--blue);border-color:var(--blue);color:#fff}
+.cta a.star:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cta .stars{font-family:"JetBrains Mono",monospace;font-size:12px;padding-inline-start:10px;border-inline-start:1px solid rgba(255,255,255,.4)}
+.cta .stars:empty{display:none}
+.closer{margin-top:56px;padding:24px 0;border-top:1px solid var(--ink)}
+.closer p{font-weight:900;font-size:20px;line-height:1.4}
+.closer .cta{margin-top:16px}
 footer{color:var(--slate);font-size:13px;margin-top:64px;padding-top:16px;border-top:1px solid var(--line);line-height:1.9}
 footer .mono{font-size:12px}
 @media (max-width:560px){
@@ -72,6 +82,7 @@ footer .mono{font-size:12px}
     <h1 data-i18n-html="title">كل فيديو AI <em>ببلاش</em><br>في لينك واحد</h1>
     <p class="sub" data-i18n="sub"></p>
     <p class="meta mono"><span data-i18n="checked"></span> <bdi id="date">—</bdi> · <span id="count"></span> · <a href="https://github.com/abdureda1999-ai/awesome-free-ai-video">GITHUB ↗</a></p>
+    <div class="cta"><a class="star" href="https://github.com/abdureda1999-ai/awesome-free-ai-video" target="_blank" rel="noopener"><span><span aria-hidden="true">★ </span><span data-i18n="star"></span></span><span class="stars mono" data-stars></span></a><a href="https://instagram.com/abdesigner226" target="_blank" rel="noopener"><span data-i18n="follow"></span> <bdi>@abdesigner226</bdi></a></div>
   </header>
 
   <nav id="nav"></nav>
@@ -82,6 +93,9 @@ footer .mono{font-size:12px}
 
   <section><div class="sec"><h2 data-i18n="changes">آخر التحديثات</h2></div>
   <ul class="log" id="log"></ul></section>
+
+  <section class="closer"><p data-i18n="closer"></p>
+    <div class="cta"><a class="star" href="https://github.com/abdureda1999-ai/awesome-free-ai-video" target="_blank" rel="noopener"><span><span aria-hidden="true">★ </span><span data-i18n="star"></span></span><span class="stars mono" data-stars></span></a><a href="https://instagram.com/abdesigner226" target="_blank" rel="noopener"><span data-i18n="follow"></span> <bdi>@abdesigner226</bdi></a></div></section>
 
   <footer>
     <div data-i18n="legend">رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.</div>
@@ -97,12 +111,14 @@ const T = {
         official:'رسمي', reported:'متداول', gone:'راح', source:'المصدر ↗', on:'',
         legend:'رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.',
         foot:'مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.', contribute:'ابعت تحديث', lang:'EN',
+        star:'ادّي الليست نجمة على GitHub', follow:'تابعني على إنستجرام', closer:'الليست فادتك؟ ادّيها نجمة على GitHub عشان توصل لغيرك، وتابعني عشان تعرف أول ما أداة جديدة تبقى ببلاش.',
         cats:{ daily:'كل يوم', monthly:'كل شهر', once:'مرة واحدة', app:'تطبيقات', local:'على جهازك', images:'صور', gone:'راح' } },
   en: { title:'Every AI video tool,<br><em>free</em>, in one link', made:'ABDU REDA', tools:'TOOLS', sub:'Every AI video and image tool you can use for free, with the real limits. Checked by hand, no affiliate links.',
         checked:'LAST CHECKED', search:'Search a tool', empty:'No results.', changes:'Latest changes', all:'All',
         official:'OFFICIAL', reported:'REPORTED', gone:'GONE', source:'SOURCE ↗', on:'',
         legend:'Official: from the company\'s own page. Reported: from reviews; your account may differ.',
         foot:'Not affiliated with any company. Check your own account before planning a project around these numbers.', contribute:'SEND AN UPDATE', lang:'AR',
+        star:'Star on GitHub', follow:'Follow on Instagram', closer:'Useful? Star it on GitHub so more people find it, and follow to hear first when a new tool goes free.',
         cats:{ daily:'Daily', monthly:'Monthly', once:'One-time', app:'Apps', local:'Local', images:'Images', gone:'Gone' } },
 };
 let D, L = [], lang = 'ar', f = 'all', q = '';
@@ -147,6 +163,9 @@ function render() {
 $('#langBtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (x) {} render(); };
 $('#nav').onclick = ev => { const b = ev.target.closest('button'); if (b) { f = b.dataset.id; render(); } };
 $('#q').oninput = ev => { q = ev.target.value; render(); };
+
+fetch('https://api.github.com/repos/abdureda1999-ai/awesome-free-ai-video').then(r => r.json())
+  .then(r => { if (r.stargazers_count >= 10) document.querySelectorAll('[data-stars]').forEach(el => el.textContent = r.stargazers_count.toLocaleString('en')); }).catch(() => {});
 
 Promise.all([fetch('data/tools.json').then(r => r.json()), fetch('data/changelog.json').then(r => r.json())])
   .then(([d, l]) => { D = d; L = l; render(); })
