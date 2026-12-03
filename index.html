@@ -3,269 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كل فيديو AI ببلاش · Free AI Video</title>
-<meta name="description" content="Every AI video and image tool you can use for free, with the real limits. Checked by hand, dated, no affiliate links. English + Arabic.">
-<meta property="og:title" content="كل فيديو AI ببلاش · Free AI Video">
-<meta property="og:description" content="Every free AI video & image tool, with the real limits. Checked by hand, dated.">
+<title>Free AI Video</title>
+<meta name="description" content="Every AI video and image tool you can use for free, with the real limits. Checked by hand, dated, no affiliate links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Inter:wght@500;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F6F7FA; --surface:#FFFFFF; --ink:#111318; --slate:#687082; --muted:#9BA3B5;
-  --line:rgba(17,19,24,.09); --blue:#0055FF; --blue2:#2E7BFF; --blue-soft:rgba(0,85,255,.08);
-  --warn:#8A6A00; --warn-soft:rgba(255,190,0,.14); --gone:#9BA3B5;
-  --shadow:0 14px 34px rgba(17,19,24,.08);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0D0F14; --surface:#161922; --ink:#F1F3F8; --slate:#A3AABB; --muted:#6B7385;
-    --line:rgba(255,255,255,.09); --blue:#3D7BFF; --blue2:#5C93FF; --blue-soft:rgba(61,123,255,.14);
-    --warn:#F2C94C; --warn-soft:rgba(242,201,76,.12); --gone:#6B7385; --shadow:0 14px 34px rgba(0,0,0,.35);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0D0F14; --surface:#161922; --ink:#F1F3F8; --slate:#A3AABB; --muted:#6B7385;
-  --line:rgba(255,255,255,.09); --blue:#3D7BFF; --blue2:#5C93FF; --blue-soft:rgba(61,123,255,.14);
-  --warn:#F2C94C; --warn-soft:rgba(242,201,76,.12); --gone:#6B7385; --shadow:0 14px 34px rgba(0,0,0,.35);
-}
+:root{--bg:#fff;--ink:#111;--soft:#6b6b6b;--line:#e8e8e8;--link:#0055ff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f0f0f;--ink:#ededed;--soft:#8f8f8f;--line:#262626;--link:#5b8cff}}
+:root[data-theme="dark"]{--bg:#0f0f0f;--ink:#ededed;--soft:#8f8f8f;--line:#262626;--link:#5b8cff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font-family:Cairo,Inter,system-ui,sans-serif;line-height:1.55;
-  background-image:radial-gradient(var(--line) 1.2px,transparent 1.3px);background-size:28px 28px}
-[dir="ltr"] body{font-family:Inter,Cairo,system-ui,sans-serif}
-a{color:var(--blue);text-decoration:none}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+[dir="ltr"] body{font-family:Inter,"IBM Plex Sans Arabic",system-ui,sans-serif}
+a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
-.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
-.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.02em}
-
-/* top bar */
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 0;flex-wrap:wrap}
-.top > *{min-width:0}
-.brand{font-weight:900;font-size:15px;color:var(--slate)}
-.brand b{color:var(--blue)}
-.btn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;box-shadow:var(--shadow)}
-.btn:hover{border-color:var(--blue)}
-.btn.primary{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;border:0}
-
-/* hero */
-.hero{text-align:center;padding:36px 0 26px}
-.tag{display:inline-block;font-size:12px;letter-spacing:.14em;color:var(--slate);border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px}
-h1{font-weight:900;font-size:clamp(34px,7vw,64px);line-height:1.15;margin:16px 0 10px}
-h1 .pill{display:inline-block;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;border-radius:999px;padding:0 .45em .08em;box-shadow:0 14px 30px rgba(0,85,255,.28)}
-.sub{color:var(--slate);font-size:clamp(15px,2.4vw,19px);max-width:640px;margin:0 auto}
-.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
-.stat{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:10px 16px;box-shadow:var(--shadow);font-weight:800}
-.stat span{color:var(--blue)}
-
-/* controls */
-.controls{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:12px 0;border-bottom:1px solid var(--line)}
-.search{width:100%;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:12px 16px;font:inherit;font-size:16px;outline:none}
-.search:focus{border-color:var(--blue)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;white-space:nowrap}
-.chip[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
-
-/* sections */
-section.cat{margin:30px 0}
-section.cat h2{font-size:22px;font-weight:900;margin-bottom:6px}
-section.cat .intro{color:var(--slate);margin-bottom:12px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
-.card,.tip{min-width:0;overflow-wrap:anywhere}
-.card{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
-.card.gone{opacity:.72}
-.card .head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.card .name{font-family:Inter,Cairo,sans-serif;font-weight:900;font-size:19px;color:var(--ink)}
-.card .allow{font-weight:900;font-size:18px;color:var(--blue);line-height:1.35}
-.card.gone .allow{color:var(--gone)}
-.card .notes{color:var(--slate);font-size:14.5px}
-.card .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px;font-size:12px;color:var(--muted)}
-.badge{flex:0 0 auto;font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap}
-.b-official{background:var(--blue-soft);color:var(--blue)}
-.b-reported{background:var(--warn-soft);color:var(--warn)}
-.b-gone{background:var(--line);color:var(--gone)}
-.empty{text-align:center;color:var(--slate);padding:40px 0;display:none}
-
-/* changes + tips */
-.panel{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
-.changes li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line)}
-.changes li:last-child{border:0}
-.changes .d{font-weight:800;color:var(--blue);margin-inline-end:8px}
-.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px}
-.tip{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:16px}
-.tip b{display:block;margin-bottom:4px}
-.tip p{color:var(--slate);font-size:14.5px}
-.legend{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px;font-size:13px;color:var(--slate)}
-footer{text-align:center;color:var(--slate);padding:40px 0 60px;font-size:14px}
-footer .row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:12px}
-h2.block{font-size:22px;font-weight:900;margin:34px 0 12px}
-@media (max-width:520px){ .grid{grid-template-columns:1fr} .card .name{font-size:18px} .brand .sub2{display:none} .btn{padding:7px 12px;font-size:13px} }
-bdi,.ltr{unicode-bidi:isolate;direction:ltr}
+main{max-width:720px;margin:0 auto;padding:56px 20px 80px}
+header{margin-bottom:40px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+h1{font-size:22px;font-weight:600}
+p.sub{color:var(--soft);margin-top:6px}
+.meta{color:var(--soft);font-size:14px;margin-top:12px}
+button.link{background:none;border:0;color:var(--link);font:inherit;font-size:14px;cursor:pointer;padding:0}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;font:inherit;color:var(--soft);cursor:pointer;padding:0}
+nav button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+input{width:100%;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:10px 0;margin-bottom:24px;outline:none}
+input:focus{border-color:var(--ink)}
+h2{font-size:13px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin:36px 0 4px}
+[dir="rtl"] h2{text-transform:none;letter-spacing:0;font-size:14px}
+.item{padding:14px 0;border-bottom:1px solid var(--line)}
+.item .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item .name{font-weight:600;color:var(--ink)}
+.item .allow{font-variant-numeric:tabular-nums;text-align:end}
+.item .notes{color:var(--soft);font-size:14px;margin-top:4px}
+.item .foot{color:var(--soft);font-size:12px;margin-top:6px}
+.item.gone .name,.item.gone .allow{color:var(--soft)}
+bdi{unicode-bidi:isolate;direction:ltr}
+.empty{color:var(--soft);padding:24px 0;display:none}
+ul.log{list-style:none}
+ul.log li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+ul.log bdi{color:var(--soft);margin-inline-end:10px}
+footer{color:var(--soft);font-size:13px;margin-top:56px;line-height:1.8}
+@media (max-width:520px){main{padding-top:36px}.item .top{display:block}.item .name,.item .allow{display:block;text-align:start}.item .allow{margin-top:2px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="top">
-    <div class="brand"><b><bdi>@abdesigner226</bdi></b><span class="sub2"> · <span data-i18n="brandSub">awesome-free-ai-video</span></span></div>
-    <div style="display:flex;gap:8px">
-      <button class="btn" id="langBtn" type="button">English</button>
-      <a class="btn primary" href="https://github.com/abdureda1999-ai/awesome-free-ai-video" target="_blank" rel="noopener">★ GitHub</a>
+<main>
+  <header>
+    <div class="row">
+      <h1 data-i18n="title">كل فيديو AI ببلاش</h1>
+      <button class="link" id="langBtn" type="button">English</button>
     </div>
-  </div>
-
-  <header class="hero">
-    <span class="tag mono" data-i18n="tag">FREE AI VIDEO · CHECKED BY HAND</span>
-    <h1 data-i18n-html="title">كل فيديو AI <span class="pill">ببلاش</span><br>في لينك واحد</h1>
-    <p class="sub" data-i18n="sub">كل أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومكتوب عليها التاريخ، ومن غير لينكات أفلييت.</p>
-    <div class="stats">
-      <div class="stat"><span id="statCount">—</span> <span style="color:inherit" data-i18n="statTools">أداة</span></div>
-      <div class="stat"><span data-i18n="statChecked">آخر مراجعة</span>: <bdi id="statDate">—</bdi></div>
-    </div>
-    <div class="legend">
-      <span class="badge b-official" data-i18n="lOfficial">✅ رسمي: من صفحة الشركة</span>
-      <span class="badge b-reported" data-i18n="lReported">⚠️ متداول: من مراجعات</span>
-      <span class="badge b-gone" data-i18n="lGone">❌ ماعادش ببلاش</span>
-    </div>
+    <p class="sub" data-i18n="sub">أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومن غير لينكات أفلييت.</p>
+    <p class="meta"><span data-i18n="checked">آخر مراجعة</span> <bdi id="date">—</bdi> · <a href="https://github.com/abdureda1999-ai/awesome-free-ai-video">GitHub</a></p>
   </header>
-</div>
 
-<div class="controls">
-  <div class="wrap">
-    <input class="search" id="q" type="search" autocomplete="off" data-i18n-ph="search" placeholder="دوّر على أداة… Kling، Veo، Seedance">
-    <div class="chips" id="chips" role="toolbar"></div>
-  </div>
-</div>
+  <nav id="nav"></nav>
+  <input id="q" type="search" autocomplete="off" data-i18n-ph="search" placeholder="دوّر على أداة">
 
-<main class="wrap">
-  <div id="sections"></div>
-  <p class="empty" id="empty" data-i18n="empty">مفيش أداة بالاسم ده.</p>
+  <div id="list"></div>
+  <p class="empty" id="empty" data-i18n="empty">مفيش نتايج.</p>
 
-  <h2 class="block" data-i18n="changesTitle">🆕 آخر التحديثات</h2>
-  <div class="panel"><ul class="changes" id="changes"></ul></div>
+  <h2 data-i18n="changes">آخر التحديثات</h2>
+  <ul class="log" id="log"></ul>
 
-  <h2 class="block" data-i18n="tipsTitle">💡 إزاي تطلّع أكتر من الكريدت المجاني</h2>
-  <div class="tips" id="tips"></div>
+  <footer>
+    <div data-i18n="legend">رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.</div>
+    <div data-i18n="foot">مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.</div>
+    <div><a href="https://github.com/abdureda1999-ai/awesome-free-ai-video/blob/main/CONTRIBUTING.md" data-i18n="contribute">ابعت تحديث</a> · <a href="https://instagram.com/abdesigner226"><bdi>@abdesigner226</bdi></a></div>
+  </footer>
 </main>
 
-<footer class="wrap">
-  <div data-i18n="foot1">مش تابعين لأي شركة، ومفيش لينكات أفلييت. الأرقام هي اللي قدرنا نتأكد منها في التاريخ المكتوب، فراجع حسابك قبل ما تخطط مشروع عليها.</div>
-  <div class="row">
-    <a class="btn" href="https://github.com/abdureda1999-ai/awesome-free-ai-video/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-i18n="contribute">حاجة اتغيرت؟ ابعت تحديث</a>
-    <a class="btn" href="https://instagram.com/abdesigner226" target="_blank" rel="noopener">Instagram @abdesigner226</a>
-  </div>
-  <div style="margin-top:14px" data-i18n="made">عملها عبده رضا</div>
-</footer>
-
 <script>
-const I18N = {
-  ar: {
-    brandSub:'كل فيديو AI ببلاش', tag:'FREE AI VIDEO · CHECKED BY HAND',
-    title:'كل فيديو AI <span class="pill">ببلاش</span><br>في لينك واحد',
-    sub:'كل أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومكتوب عليها التاريخ، ومن غير لينكات أفلييت.',
-    statTools:'أداة', statChecked:'آخر مراجعة', lOfficial:'✅ رسمي: من صفحة الشركة', lReported:'⚠️ متداول: من مراجعات', lGone:'❌ ماعادش ببلاش',
-    search:'دوّر على أداة… Kling، Veo، Seedance', all:'الكل', empty:'مفيش أداة بالاسم ده.',
-    changesTitle:'🆕 آخر التحديثات', tipsTitle:'💡 إزاي تطلّع أكتر من الكريدت المجاني',
-    official:'✅ رسمي', reported:'⚠️ متداول', gone:'❌ راح', checked:'اتراجعت', source:'المصدر', open:'افتح',
-    foot1:'مش تابعين لأي شركة، ومفيش لينكات أفلييت. الأرقام هي اللي قدرنا نتأكد منها في التاريخ المكتوب، فراجع حسابك قبل ما تخطط مشروع عليها.',
-    contribute:'حاجة اتغيرت؟ ابعت تحديث', made:'عملها عبده رضا', lang:'English',
-    intro_local:'ببلاش على طول، من غير علامة مائية، ومن غير ما ترفع حاجة. محتاج كارت شاشة NVIDIA، وأسهل طريقة ComfyUI.',
-    intro_images:'تحويل الصورة لفيديو غالباً أحسن من الكتابة لفيديو. اعمل أول فريم ببلاش، وبعدين حركه.',
-    tips:[
-      ['اعمل الصورة الأول','أدوات الصور كريمة، والفيديو لأ. فريم أول حلو بيوفر 3 أو 4 محاولات فيديو فاشلة.'],
-      ['جرّب على أرخص وضع','Veo Lite أو Luma Draft أو 360p، وماتصرفش الكريدت الكبير غير على النسخة اللي نجحت.'],
-      ['استخدم اليومي كل يوم','Flow و Dreamina و PixVerse مش بيترحّلوا. اليوم اللي تفوّته بيروح عليك.'],
-      ['اصرف كريدت الترحيب بسرعة','بتاع Hailuo بيخلص في حوالي 3 أيام.'],
-      ['شوف الشروط','العلامة المائية والاستخدام التجاري قبل شغل أي عميل.'],
-      ['اكتب برومبت كاميرا','العدسة والزاوية والحركة والتوقيت بالثانية بيضيّعوا محاولات أقل بكتير.'],
-    ],
-  },
-  en: {
-    brandSub:'awesome-free-ai-video', tag:'FREE AI VIDEO · CHECKED BY HAND',
-    title:'Every AI video tool, <span class="pill">free</span><br>in one link',
-    sub:'Every AI video and image tool you can use for free, with the real limits. Checked by hand, dated, no affiliate links.',
-    statTools:'tools', statChecked:'Last checked', lOfficial:'✅ Official: company page', lReported:'⚠️ Reported: reviews', lGone:'❌ Not free anymore',
-    search:'Search a tool… Kling, Veo, Seedance', all:'All', empty:'No tool matches that.',
-    changesTitle:'🆕 Latest changes', tipsTitle:'💡 How to get more out of free credits',
-    official:'✅ Official', reported:'⚠️ Reported', gone:'❌ Gone', checked:'checked', source:'source', open:'Open',
-    foot1:'Not affiliated with any company above, no affiliate links. Limits are what we could confirm on the date shown; check your own account before you plan a project around them.',
-    contribute:'Something changed? Send an update', made:'Made by Abdu Reda', lang:'العربي',
-    intro_local:'Free forever, no watermark, nothing uploaded. You need an NVIDIA GPU; the easiest way in is ComfyUI.',
-    intro_images:'Image-to-video usually beats text-to-video. Make the first frame free, then animate it.',
-    tips:[
-      ['Make the image first','Free image tools are generous; video credits are not. A good first frame saves 3–4 failed tries.'],
-      ['Test on the cheapest mode','Veo Lite, Luma Draft or 360p. Spend big credits only on the version that works.'],
-      ['Use the daily ones daily','Flow, Dreamina and PixVerse don\'t roll over. Skipping a day is losing it.'],
-      ['Spend welcome credits fast','Hailuo\'s are reported to expire in about 3 days.'],
-      ['Check the rules','Watermark and commercial use, before any client job.'],
-      ['Write a camera prompt','Lens, angle, movement and timing per second waste far fewer generations.'],
-    ],
-  },
+const T = {
+  ar: { title:'كل فيديو AI ببلاش', sub:'أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومن غير لينكات أفلييت.',
+        checked:'آخر مراجعة', search:'دوّر على أداة', empty:'مفيش نتايج.', changes:'آخر التحديثات', all:'الكل',
+        official:'رسمي', reported:'متداول', gone:'ماعادش ببلاش', source:'المصدر', on:'اتراجعت',
+        legend:'رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.',
+        foot:'مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.', contribute:'ابعت تحديث', lang:'English',
+        cats:{ daily:'كل يوم', monthly:'كل شهر', once:'مرة واحدة', app:'تطبيقات', local:'على جهازك', images:'صور', gone:'راح' } },
+  en: { title:'Free AI Video', sub:'Every AI video and image tool you can use for free, with the real limits. Checked by hand, no affiliate links.',
+        checked:'Last checked', search:'Search a tool', empty:'No results.', changes:'Latest changes', all:'All',
+        official:'official', reported:'reported', gone:'not free anymore', source:'source', on:'checked',
+        legend:'Official: from the company\'s own page. Reported: from reviews; your account may differ.',
+        foot:'Not affiliated with any company. Check your own account before planning a project around these numbers.', contribute:'Send an update', lang:'العربي',
+        cats:{ daily:'Daily', monthly:'Monthly', once:'One-time', app:'Apps', local:'Local', images:'Images', gone:'Gone' } },
 };
-
-let DATA = null, LOG = [], lang = 'ar', filter = 'all', query = '';
-try { const saved = localStorage.getItem('lang'); if (saved) lang = saved; else if (!/^ar/i.test(navigator.language || '')) lang = 'en'; } catch (e) {}
-
+let D, L = [], lang = 'ar', f = 'all', q = '';
+try { lang = localStorage.getItem('lang') || (/^ar/i.test(navigator.language || '') ? 'ar' : 'en'); } catch (e) {}
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
-const tr = k => I18N[lang][k] ?? I18N.en[k] ?? k;
+const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const t = k => T[lang][k];
 
-function applyStatic() {
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = tr(el.dataset.i18n); });
-  document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = tr(el.dataset.i18nHtml); });
-  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = tr(el.dataset.i18nPh); });
-  $('#langBtn').textContent = tr('lang');
-  $('#tips').innerHTML = tr('tips').map(([b, p]) => `<div class="tip"><b>${esc(b)}</b><p>${esc(p)}</p></div>`).join('');
-}
-
-function renderChips() {
-  const cats = [{ id: 'all', label: tr('all') }, ...DATA.categories.map(c => ({ id: c.id, label: `${c.icon} ${(c[lang] || c.en).split(':')[0]}` }))];
-  // shorter chip labels
-  const short = { ar: { daily:'🎥 كل يوم', monthly:'📅 كل شهر', once:'🎁 مرة واحدة', app:'📱 تطبيقات', local:'💻 على جهازك', images:'🖼️ صور', gone:'❌ راح' },
-                  en: { daily:'🎥 Daily', monthly:'📅 Monthly', once:'🎁 One-time', app:'📱 Apps', local:'💻 Local', images:'🖼️ Images', gone:'❌ Gone' } };
-  $('#chips').innerHTML = cats.map(c => `<button class="chip" type="button" data-id="${c.id}" aria-pressed="${filter === c.id}">${esc(c.id === 'all' ? c.label : short[lang][c.id] || c.label)}</button>`).join('');
-}
-
-function card(t) {
-  const n = t.notes[lang] || t.notes.en, a = t.allowance[lang] || t.allowance.en;
-  const name = t.url ? `<a class="name" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>` : `<span class="name">${esc(t.name)}</span>`;
-  const src = t.source ? `<a href="${esc(t.source)}" target="_blank" rel="noopener">${tr('source')}</a>` : '';
-  return `<article class="card ${t.status === 'gone' ? 'gone' : ''}">
-    <div class="head">${name}<span class="badge b-${t.status}">${tr(t.status)}</span></div>
-    <div class="allow">${esc(a)}</div>
-    ${n ? `<div class="notes">${esc(n)}</div>` : ''}
-    <div class="foot"><span class="mono">${tr('checked')} <bdi>${esc(t.checked)}</bdi></span>${src}</div>
-  </article>`;
+function item(x) {
+  const n = x.notes[lang] || x.notes.en, a = x.allowance[lang] || x.allowance.en;
+  const name = x.url ? `<a class="name" href="${e(x.url)}">${e(x.name)}</a>` : `<span class="name">${e(x.name)}</span>`;
+  const src = x.source ? ` · <a href="${e(x.source)}">${t('source')}</a>` : '';
+  const allow = x.status === 'gone' ? '' : `<span class="allow">${e(a)}</span>`;
+  return `<div class="item ${x.status === 'gone' ? 'gone' : ''}"><div class="top">${name}${allow}</div>`
+    + (n ? `<div class="notes">${e(n)}</div>` : '')
+    + `<div class="foot">${t(x.status)} · ${t('on')} <bdi>${e(x.checked)}</bdi>${src}</div></div>`;
 }
 
 function render() {
-  const q = query.trim().toLowerCase();
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => el.placeholder = t(el.dataset.i18nPh));
+  $('#langBtn').textContent = t('lang');
+  $('#date').textContent = D.checked;
+  $('#nav').innerHTML = [['all', t('all')], ...D.categories.map(c => [c.id, t('cats')[c.id]])]
+    .map(([id, l]) => `<button type="button" data-id="${id}" aria-pressed="${f === id}">${e(l)}</button>`).join('');
+  const s = q.trim().toLowerCase();
   let shown = 0;
-  $('#sections').innerHTML = DATA.categories.map(c => {
-    if (filter !== 'all' && filter !== c.id) return '';
-    const tools = DATA.tools.filter(t => t.category === c.id && (!q || (t.name + ' ' + t.notes.en + ' ' + t.allowance.en).toLowerCase().includes(q)));
-    if (!tools.length) return '';
-    shown += tools.length;
-    const intro = tr('intro_' + c.id);
-    return `<section class="cat"><h2>${c.icon} ${esc(c[lang] || c.en)}</h2>${intro !== 'intro_' + c.id ? `<p class="intro">${esc(intro)}</p>` : ''}<div class="grid">${tools.map(card).join('')}</div></section>`;
+  $('#list').innerHTML = D.categories.map(c => {
+    if (f !== 'all' && f !== c.id) return '';
+    const xs = D.tools.filter(x => x.category === c.id && (!s || (x.name + ' ' + x.notes.en).toLowerCase().includes(s)));
+    shown += xs.length;
+    return xs.length ? `<h2>${e(t('cats')[c.id])}</h2>${xs.map(item).join('')}` : '';
   }).join('');
   $('#empty').style.display = shown ? 'none' : 'block';
-  $('#changes').innerHTML = LOG.slice(0, 6).map(c => `<li><bdi class="d mono">${esc(c.date)}</bdi>${esc(c[lang] || c.en)}</li>`).join('');
-  $('#statCount').textContent = DATA.tools.filter(t => t.status !== 'gone').length;
-  $('#statDate').textContent = DATA.checked;
+  $('#log').innerHTML = L.slice(0, 6).map(c => `<li><bdi>${e(c.date)}</bdi>${e(c[lang] || c.en)}</li>`).join('');
 }
 
-function all() { applyStatic(); renderChips(); render(); }
-
-$('#langBtn').addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (e) {} all(); });
-$('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filter = b.dataset.id; renderChips(); render(); });
-$('#q').addEventListener('input', e => { query = e.target.value; render(); });
+$('#langBtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (x) {} render(); };
+$('#nav').onclick = ev => { const b = ev.target.closest('button'); if (b) { f = b.dataset.id; render(); } };
+$('#q').oninput = ev => { q = ev.target.value; render(); };
 
 Promise.all([fetch('data/tools.json').then(r => r.json()), fetch('data/changelog.json').then(r => r.json())])
-  .then(([d, l]) => { DATA = d; LOG = l; all(); })
-  .catch(() => { $('#sections').innerHTML = '<p class="empty" style="display:block">Could not load data/tools.json</p>'; applyStatic(); });
+  .then(([d, l]) => { D = d; L = l; render(); })
+  .catch(() => { $('#list').textContent = 'Could not load data/tools.json'; });
 </script>
 </body>
 </html>
