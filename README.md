@@ -2,6 +2,8 @@
 
 **Every AI video and image tool you can use for free, with the real limits. Checked by hand, dated, no affiliate links.**
 
+[![GitHub stars](https://img.shields.io/github/stars/abdureda1999-ai/awesome-free-ai-video?style=for-the-badge&logo=github&label=Star&color=0055FF)](https://github.com/abdureda1999-ai/awesome-free-ai-video/stargazers) [![Instagram](https://img.shields.io/badge/Instagram-@abdesigner226-111318?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abdesigner226)
+
 🌐 **[Open the website](https://abdureda1999-ai.github.io/awesome-free-ai-video/)** · [العربي 🇪🇬](README.ar.md) · Last full check: **2026-12-03** · [Something changed? Open a PR](CONTRIBUTING.md)
 
 Free tiers change every few weeks. Each row says how sure we are:

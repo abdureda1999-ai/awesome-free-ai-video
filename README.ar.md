@@ -4,6 +4,8 @@
 
 **كل أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومكتوب عليها التاريخ، ومن غير لينكات أفلييت.**
 
+[![GitHub stars](https://img.shields.io/github/stars/abdureda1999-ai/awesome-free-ai-video?style=for-the-badge&logo=github&label=Star&color=0055FF)](https://github.com/abdureda1999-ai/awesome-free-ai-video/stargazers) [![Instagram](https://img.shields.io/badge/Instagram-@abdesigner226-111318?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abdesigner226)
+
 🌐 **[افتح الموقع](https://abdureda1999-ai.github.io/awesome-free-ai-video/)** · [English](README.md) · آخر مراجعة كاملة: **2026-12-03** · [حاجة اتغيرت؟ ابعت PR](CONTRIBUTING.md)
 
 العروض المجانية بتتغير كل كام أسبوع، فكل سطر مكتوب جنبه إحنا متأكدين قد إيه:
