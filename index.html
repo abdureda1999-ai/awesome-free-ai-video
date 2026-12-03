@@ -7,55 +7,71 @@
 <meta name="description" content="Every AI video and image tool you can use for free, with the real limits. Checked by hand, dated, no affiliate links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&family=Inter:wght@500;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--ink:#111;--soft:#6b6b6b;--line:#e8e8e8;--link:#0055ff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f0f0f;--ink:#ededed;--soft:#8f8f8f;--line:#262626;--link:#5b8cff}}
-:root[data-theme="dark"]{--bg:#0f0f0f;--ink:#ededed;--soft:#8f8f8f;--line:#262626;--link:#5b8cff}
+:root{--bg:#F6F7FA;--ink:#111318;--slate:#687082;--muted:#9BA3B5;--line:rgba(17,19,24,.09);--blue:#0055FF}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0E1015;--ink:#F1F3F8;--slate:#A3AABB;--muted:#6B7385;--line:rgba(255,255,255,.10);--blue:#4D86FF}}
+:root[data-theme="dark"]{--bg:#0E1015;--ink:#F1F3F8;--slate:#A3AABB;--muted:#6B7385;--line:rgba(255,255,255,.10);--blue:#4D86FF}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-[dir="ltr"] body{font-family:Inter,"IBM Plex Sans Arabic",system-ui,sans-serif}
-a{color:var(--link);text-decoration:none}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Cairo,Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+[dir="ltr"] body{font-family:Inter,Cairo,system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
-main{max-width:720px;margin:0 auto;padding:56px 20px 80px}
-header{margin-bottom:40px}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-h1{font-size:22px;font-weight:600}
-p.sub{color:var(--soft);margin-top:6px}
-.meta{color:var(--soft);font-size:14px;margin-top:12px}
-button.link{background:none;border:0;color:var(--link);font:inherit;font-size:14px;cursor:pointer;padding:0}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-nav button{background:none;border:0;font:inherit;color:var(--soft);cursor:pointer;padding:0}
-nav button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
-input{width:100%;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:10px 0;margin-bottom:24px;outline:none}
-input:focus{border-color:var(--ink)}
-h2{font-size:13px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin:36px 0 4px}
-[dir="rtl"] h2{text-transform:none;letter-spacing:0;font-size:14px}
-.item{padding:14px 0;border-bottom:1px solid var(--line)}
-.item .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.item .name{font-weight:600;color:var(--ink)}
-.item .allow{font-variant-numeric:tabular-nums;text-align:end}
-.item .notes{color:var(--soft);font-size:14px;margin-top:4px}
-.item .foot{color:var(--soft);font-size:12px;margin-top:6px}
-.item.gone .name,.item.gone .allow{color:var(--soft)}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em}
+main{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+header{margin-bottom:36px}
+.kicker{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;font-weight:700;color:var(--blue)}
+.kicker button{background:none;border:0;font:inherit;color:var(--slate);cursor:pointer;padding:0;letter-spacing:.04em}
+.kicker button:hover{color:var(--ink)}
+h1{font-weight:900;font-size:clamp(30px,6vw,44px);line-height:1.2;margin-top:14px}
+h1 em{font-style:normal;color:var(--blue)}
+p.sub{color:var(--slate);margin-top:10px;max-width:560px}
+.meta{color:var(--slate);font-size:12px;margin-top:16px}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;font:inherit;font-weight:700;color:var(--slate);cursor:pointer;padding:0}
+nav button span{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:500;color:var(--muted);margin-inline-start:5px}
+nav button[aria-pressed="true"]{color:var(--blue)}
+nav button[aria-pressed="true"] span{color:var(--blue)}
+input{width:100%;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:12px 0;margin-bottom:12px;outline:none}
+input::placeholder{color:var(--muted)}
+input:focus{border-color:var(--blue)}
+section{margin-top:40px}
+.sec{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.sec h2{font-size:17px;font-weight:900}
+.sec .n{font-size:12px;color:var(--slate)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .name{font-family:Inter,Cairo,sans-serif;font-weight:800;color:var(--ink)}
+.item .allow{font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.item .notes{grid-column:2;color:var(--slate);font-size:14px;line-height:1.6}
+.item .foot{grid-column:1;grid-row:2;font-size:11px;color:var(--muted);align-self:start;padding-top:3px}
+.item .foot .official{color:var(--blue)}
+.item.gone .name{color:var(--slate)}
+.item.gone .notes{grid-column:2;grid-row:1 / span 2}
 bdi{unicode-bidi:isolate;direction:ltr}
-.empty{color:var(--soft);padding:24px 0;display:none}
+[dir="rtl"] .meta,[dir="rtl"] footer .mono{font-family:Cairo,sans-serif;letter-spacing:0;font-size:13px}
+[dir="rtl"] .meta bdi,[dir="rtl"] footer bdi{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.04em}
+.empty{color:var(--slate);padding:24px 0;display:none}
 ul.log{list-style:none}
-ul.log li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
-ul.log bdi{color:var(--soft);margin-inline-end:10px}
-footer{color:var(--soft);font-size:13px;margin-top:56px;line-height:1.8}
-@media (max-width:520px){main{padding-top:36px}.item .top{display:block}.item .name,.item .allow{display:block;text-align:start}.item .allow{margin-top:2px}}
+ul.log li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+ul.log bdi{color:var(--slate);font-size:12px;padding-top:2px}
+footer{color:var(--slate);font-size:13px;margin-top:64px;padding-top:16px;border-top:1px solid var(--line);line-height:1.9}
+footer .mono{font-size:12px}
+@media (max-width:560px){
+  main{padding-top:36px}
+  .item{grid-template-columns:minmax(0,1fr)}
+  .item .notes,.item .foot,.item.gone .notes{grid-column:1;grid-row:auto}
+  .item .foot{padding-top:4px}
+  ul.log li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
 </style>
 </head>
 <body>
 <main>
   <header>
-    <div class="row">
-      <h1 data-i18n="title">كل فيديو AI ببلاش</h1>
-      <button class="link" id="langBtn" type="button">English</button>
-    </div>
-    <p class="sub" data-i18n="sub">أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومن غير لينكات أفلييت.</p>
-    <p class="meta"><span data-i18n="checked">آخر مراجعة</span> <bdi id="date">—</bdi> · <a href="https://github.com/abdureda1999-ai/awesome-free-ai-video">GitHub</a></p>
+    <div class="kicker mono"><span><bdi>@ABDESIGNER226</bdi> · FREE AI VIDEO</span><button id="langBtn" type="button">EN</button></div>
+    <h1 data-i18n-html="title">كل فيديو AI <em>ببلاش</em><br>في لينك واحد</h1>
+    <p class="sub" data-i18n="sub"></p>
+    <p class="meta mono"><span data-i18n="checked"></span> <bdi id="date">—</bdi> · <span id="count"></span> · <a href="https://github.com/abdureda1999-ai/awesome-free-ai-video">GITHUB ↗</a></p>
   </header>
 
   <nav id="nav"></nav>
@@ -64,29 +80,29 @@ footer{color:var(--soft);font-size:13px;margin-top:56px;line-height:1.8}
   <div id="list"></div>
   <p class="empty" id="empty" data-i18n="empty">مفيش نتايج.</p>
 
-  <h2 data-i18n="changes">آخر التحديثات</h2>
-  <ul class="log" id="log"></ul>
+  <section><div class="sec"><h2 data-i18n="changes">آخر التحديثات</h2></div>
+  <ul class="log" id="log"></ul></section>
 
   <footer>
     <div data-i18n="legend">رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.</div>
     <div data-i18n="foot">مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.</div>
-    <div><a href="https://github.com/abdureda1999-ai/awesome-free-ai-video/blob/main/CONTRIBUTING.md" data-i18n="contribute">ابعت تحديث</a> · <a href="https://instagram.com/abdesigner226"><bdi>@abdesigner226</bdi></a></div>
+    <div class="mono"><a href="https://github.com/abdureda1999-ai/awesome-free-ai-video/blob/main/CONTRIBUTING.md" data-i18n="contribute"></a> · <a href="https://instagram.com/abdesigner226"><bdi>@ABDESIGNER226</bdi></a> · <span data-i18n="made"></span></div>
   </footer>
 </main>
 
 <script>
 const T = {
-  ar: { title:'كل فيديو AI ببلاش', sub:'أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومن غير لينكات أفلييت.',
+  ar: { title:'كل فيديو AI <em>ببلاش</em><br>في لينك واحد', made:'عبده رضا', tools:'أداة', sub:'أدوات فيديو وصور الـ AI اللي تقدر تستخدمها ببلاش، بالحدود الحقيقية. متراجعة بإيدينا، ومن غير لينكات أفلييت.',
         checked:'آخر مراجعة', search:'دوّر على أداة', empty:'مفيش نتايج.', changes:'آخر التحديثات', all:'الكل',
-        official:'رسمي', reported:'متداول', gone:'ماعادش ببلاش', source:'المصدر', on:'اتراجعت',
+        official:'رسمي', reported:'متداول', gone:'راح', source:'المصدر ↗', on:'',
         legend:'رسمي: من صفحة الشركة. متداول: من مراجعات، والرقم ممكن يختلف في حسابك.',
-        foot:'مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.', contribute:'ابعت تحديث', lang:'English',
+        foot:'مش تابعين لأي شركة. راجع حسابك قبل ما تخطط مشروع على الأرقام دي.', contribute:'ابعت تحديث', lang:'EN',
         cats:{ daily:'كل يوم', monthly:'كل شهر', once:'مرة واحدة', app:'تطبيقات', local:'على جهازك', images:'صور', gone:'راح' } },
-  en: { title:'Free AI Video', sub:'Every AI video and image tool you can use for free, with the real limits. Checked by hand, no affiliate links.',
-        checked:'Last checked', search:'Search a tool', empty:'No results.', changes:'Latest changes', all:'All',
-        official:'official', reported:'reported', gone:'not free anymore', source:'source', on:'checked',
+  en: { title:'Every AI video tool,<br><em>free</em>, in one link', made:'ABDU REDA', tools:'TOOLS', sub:'Every AI video and image tool you can use for free, with the real limits. Checked by hand, no affiliate links.',
+        checked:'LAST CHECKED', search:'Search a tool', empty:'No results.', changes:'Latest changes', all:'All',
+        official:'OFFICIAL', reported:'REPORTED', gone:'GONE', source:'SOURCE ↗', on:'',
         legend:'Official: from the company\'s own page. Reported: from reviews; your account may differ.',
-        foot:'Not affiliated with any company. Check your own account before planning a project around these numbers.', contribute:'Send an update', lang:'العربي',
+        foot:'Not affiliated with any company. Check your own account before planning a project around these numbers.', contribute:'SEND AN UPDATE', lang:'AR',
         cats:{ daily:'Daily', monthly:'Monthly', once:'One-time', app:'Apps', local:'Local', images:'Images', gone:'Gone' } },
 };
 let D, L = [], lang = 'ar', f = 'all', q = '';
@@ -99,31 +115,33 @@ function item(x) {
   const n = x.notes[lang] || x.notes.en, a = x.allowance[lang] || x.allowance.en;
   const name = x.url ? `<a class="name" href="${e(x.url)}">${e(x.name)}</a>` : `<span class="name">${e(x.name)}</span>`;
   const src = x.source ? ` · <a href="${e(x.source)}">${t('source')}</a>` : '';
-  const allow = x.status === 'gone' ? '' : `<span class="allow">${e(a)}</span>`;
-  return `<div class="item ${x.status === 'gone' ? 'gone' : ''}"><div class="top">${name}${allow}</div>`
+  const allow = x.status === 'gone' ? '' : `<div class="allow">${e(a)}</div>`;
+  return `<div class="item ${x.status === 'gone' ? 'gone' : ''}">${name}${allow}`
     + (n ? `<div class="notes">${e(n)}</div>` : '')
-    + `<div class="foot">${t(x.status)} · ${t('on')} <bdi>${e(x.checked)}</bdi>${src}</div></div>`;
+    + `<div class="foot ${lang === 'en' ? 'mono' : ''}"><span class="${x.status}">${t(x.status)}</span> · <bdi class="mono">${e(x.checked)}</bdi>${src}</div></div>`;
 }
 
 function render() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
+  document.querySelectorAll('[data-i18n-html]').forEach(el => el.innerHTML = t(el.dataset.i18nHtml));
+  $('#count').textContent = `${D.tools.filter(x => x.status !== 'gone').length} ${t('tools')}`;
   document.querySelectorAll('[data-i18n-ph]').forEach(el => el.placeholder = t(el.dataset.i18nPh));
   $('#langBtn').textContent = t('lang');
   $('#date').textContent = D.checked;
-  $('#nav').innerHTML = [['all', t('all')], ...D.categories.map(c => [c.id, t('cats')[c.id]])]
-    .map(([id, l]) => `<button type="button" data-id="${id}" aria-pressed="${f === id}">${e(l)}</button>`).join('');
+  $('#nav').innerHTML = [['all', t('all'), D.tools.length], ...D.categories.map(c => [c.id, t('cats')[c.id], D.tools.filter(x => x.category === c.id).length])]
+    .map(([id, l, n]) => `<button type="button" data-id="${id}" aria-pressed="${f === id}">${e(l)}<span>${n}</span></button>`).join('');
   const s = q.trim().toLowerCase();
   let shown = 0;
   $('#list').innerHTML = D.categories.map(c => {
     if (f !== 'all' && f !== c.id) return '';
     const xs = D.tools.filter(x => x.category === c.id && (!s || (x.name + ' ' + x.notes.en).toLowerCase().includes(s)));
     shown += xs.length;
-    return xs.length ? `<h2>${e(t('cats')[c.id])}</h2>${xs.map(item).join('')}` : '';
+    return xs.length ? `<section><div class="sec"><h2>${e(t('cats')[c.id])}</h2><span class="n mono">${String(xs.length).padStart(2, '0')}</span></div>${xs.map(item).join('')}</section>` : '';
   }).join('');
   $('#empty').style.display = shown ? 'none' : 'block';
-  $('#log').innerHTML = L.slice(0, 6).map(c => `<li><bdi>${e(c.date)}</bdi>${e(c[lang] || c.en)}</li>`).join('');
+  $('#log').innerHTML = L.slice(0, 6).map(c => `<li><bdi class="mono">${e(c.date)}</bdi><span>${e(c[lang] || c.en)}</span></li>`).join('');
 }
 
 $('#langBtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (x) {} render(); };
