@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-04",
+    "en": "Luma Dream Machine: no free plan on the official pricing page anymore (~8 drafts/month → paid only)",
+    "ar": "Luma Dream Machine: الباقة المجانية مش موجودة في صفحة الأسعار الرسمية (حوالي 8 مسودات في الشهر ← مدفوع بس)"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "Ideogram: new accounts get no free credits since 2026-11-26 (moved to \"Not free anymore\")",
+    "ar": "Ideogram: الحسابات الجديدة مابقاش ليها كريدت ببلاش من 2026-11-26"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "Google Vids: confirmed from Google's help page, 60 seconds of AI video clips a month (was \"6 generations\")",
+    "ar": "Google Vids: اتأكدنا من صفحة جوجل، 60 ثانية فيديو في الشهر (كان مكتوب 6 فيديوهات)"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "Google Flow: still 50 credits/day, but Veo 3.1 Fast and Quality retire on 2026-12-05; use Lite or Omni Flash 1.2",
+    "ar": "Google Flow: لسه 50 كريدت في اليوم، بس Veo 3.1 Fast و Quality هيتشالوا يوم 2026-12-05، استخدم Lite أو Omni Flash 1.2"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "PixVerse: confirmed from the help center, up to 60 free credits a day (sign-up bonus unclear, was \"90\")",
+    "ar": "PixVerse: اتأكدنا من صفحتهم، لحد 60 كريدت ببلاش في اليوم (كريدت التسجيل مش واضح، كان مكتوب 90)"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "Bing Image Creator: confirmed 15 fast creations a day, then unlimited at standard speed",
+    "ar": "Bing Image Creator: اتأكدنا، 15 صورة سريعة في اليوم وبعدها من غير حدود بالسرعة العادية"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "Wan 2.2: official minimum is 24 GB VRAM for the 5B model (was ~16 GB)",
+    "ar": "Wan 2.2: أقل حاجة رسمياً 24 جيجا VRAM لموديل 5B (كان مكتوب 16)"
+  },
+  {
+    "date": "2026-12-04",
+    "en": "HunyuanVideo 1.5: official minimum is 14 GB VRAM with offloading (was ~24 GB)",
+    "ar": "HunyuanVideo 1.5: أقل حاجة رسمياً 14 جيجا VRAM مع الـ offloading (كان مكتوب 24)"
+  },
+  {
     "date": "2026-12-03",
     "en": "List launched: 21 free tools checked by hand (video, local models, images), plus 3 that aren't free anymore.",
     "ar": "الليستة نزلت: 21 أداة ببلاش متراجعة بإيدينا (فيديو، وموديلات على جهازك، وصور)، و3 ماعادوش ببلاش."
