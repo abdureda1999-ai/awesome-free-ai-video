@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-22",
   "categories": [
     { "id": "daily", "icon": "🎥", "en": "Video: free credits that refresh every day", "ar": "فيديو: كريدت بيتجدد كل يوم" },
     { "id": "monthly", "icon": "📅", "en": "Video: free credits that refresh every month", "ar": "فيديو: كريدت بيتجدد كل شهر" },
@@ -12,25 +12,25 @@
   "tools": [
     {
       "id": "google-flow", "name": "Google Flow", "url": "https://labs.google/flow", "category": "daily", "status": "official",
-      "source": "https://support.google.com/flow/answer/16526234", "checked": "2026-12-04",
+      "source": "https://support.google.com/flow/answer/16526234", "checked": "2026-12-22",
       "allowance": { "en": "50 credits/day", "ar": "50 كريدت في اليوم" },
       "notes": {
-        "en": "One shared pool, refreshed by your first generation of the day; unused credits don't roll over. Upgrading removes them. Veo 3.1 Lite ≈ 10 credits, so ~5 short clips a day. Veo 3.1 Fast and Quality retire on 2026-12-05; use Veo 3.1 Lite or Omni Flash 1.2. Free users may not be able to generate at peak hours (about 2–5 PM UTC). 18+ only.",
-        "ar": "رصيد واحد بيتجدد مع أول فيديو تعمله في اليوم، واللي مااستخدمتوش مش بيترحّل. Veo 3.1 Lite تقريباً 10 كريدت، يعني حوالي 5 كليبات قصيرة في اليوم. Veo 3.1 Fast و Quality هيتشالوا يوم 2026-12-05، استخدم Veo 3.1 Lite أو Omni Flash 1.2. وقت الزحمة (حوالي 4 لـ 7 بالليل بتوقيت مصر) ممكن ماتعرفش تعمل فيديو ببلاش. +18 بس."
+        "en": "One shared pool, refreshed by your first generation of the day; unused credits don't roll over. Upgrading removes them. Veo 3.1 Lite costs 10 credits, so 5 short clips a day. Omni Flash 1.2 costs 1 credit/second at 360p (up to 50 seconds a day) or 3 at 720p. Free users may not be able to generate at peak hours (about 2–5 PM UTC). 18+ only.",
+        "ar": "رصيد واحد بيتجدد مع أول فيديو تعمله في اليوم، واللي مااستخدمتوش مش بيترحّل. Veo 3.1 Lite بـ 10 كريدت، يعني 5 كليبات قصيرة في اليوم. Omni Flash 1.2 بكريدت واحد في الثانية بجودة 360p (لحد 50 ثانية في اليوم) أو 3 بجودة 720p. وقت الزحمة (حوالي 4 لـ 7 بالليل بتوقيت مصر) ممكن ماتعرفش تعمل فيديو ببلاش. +18 بس."
       }
     },
     {
       "id": "dreamina", "name": "Dreamina", "url": "https://dreamina.capcut.com", "category": "daily", "status": "official",
-      "source": "https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq", "checked": "2026-12-03",
-      "allowance": { "en": "~120 credits/day (US); reported UK 105, Australia/Japan/Indonesia 225", "ar": "حوالي 120 في اليوم (أمريكا)، وبيختلف من بلد للتانية" },
+      "source": "https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq", "checked": "2026-12-22",
+      "allowance": { "en": "120 credits/day (can vary)", "ar": "120 كريدت في اليوم (ممكن يختلف)" },
       "notes": {
-        "en": "Seedance models (CapCut / ByteDance). Watermark-free download is paid. Not every free account gets every Seedance 2.5 mode.",
-        "ar": "موديلات Seedance. التحميل من غير علامة مائية مدفوع."
+        "en": "Seedance models (CapCut / ByteDance). Watermark-free download is paid. Not every free account gets every Seedance 2.5 mode. The official page gives no numbers per country; users have reported 105 in the UK and 225 in Australia, Japan and Indonesia.",
+        "ar": "موديلات Seedance. التحميل من غير علامة مائية مدفوع. الصفحة الرسمية مافيهاش أرقام لكل بلد، وناس في بلاد تانية قالت أرقام مختلفة."
       }
     },
     {
       "id": "pixverse", "name": "PixVerse", "url": "https://pixverse.ai", "category": "daily", "status": "official",
-      "source": "https://pixverse.ai/en/help-center/credits", "checked": "2026-12-04",
+      "source": "https://pixverse.ai/en/help-center/credits", "checked": "2026-12-22",
       "allowance": { "en": "Up to 60 credits/day + sign-up credits", "ar": "لحد 60 كريدت في اليوم + كريدت أول ما تسجل" },
       "notes": {
         "en": "Daily credits come on your first login after 00:00 UTC and expire the same day. PixVerse pages differ on the free numbers (another page says 60 at sign-up + 30/day). ~1–2 short clips a day. Watermarked, low resolution.",
@@ -38,14 +38,14 @@
       }
     },
     {
-      "id": "kling", "name": "Kling", "url": "https://klingai.com", "category": "daily", "status": "reported",
-      "source": "", "checked": "2026-12-03",
-      "allowance": { "en": "66 credits", "ar": "66 كريدت" },
-      "notes": { "en": "Sources disagree on whether they refresh daily or monthly. 5 s max, watermarked. ~2 standard clips.", "ar": "المصادر مختلفة: بيتجددوا كل يوم ولا كل شهر. أقصى مدة 5 ثواني وبعلامة مائية." }
+      "id": "kling", "name": "Kling", "url": "https://klingai.com", "category": "once", "status": "official",
+      "source": "https://kling.ai/app/membership/membership-plan", "checked": "2026-12-22",
+      "allowance": { "en": "Limited-time sign-up credits, amount not published", "ar": "كريدت هدية لفترة محدودة لما تسجل، والعدد مش معلن" },
+      "notes": { "en": "The official plans page lists no monthly credits for the free Basic plan and labels daily credits as a subscriber benefit. Blogs still report 66 free credits. Watermarked, no commercial use, no 1080p.", "ar": "صفحة الباقات الرسمية مش كاتبة كريدت شهري للباقة المجانية، وكاتبة إن الكريدت اليومي للمشتركين. فيه مدونات لسه بتقول 66 كريدت. بعلامة مائية ومن غير استخدام تجاري." }
     },
     {
       "id": "google-vids", "name": "Google Vids", "url": "https://vids.google.com", "category": "monthly", "status": "official",
-      "source": "https://support.google.com/docs/answer/15609411", "checked": "2026-12-04",
+      "source": "https://support.google.com/docs/answer/15609411", "checked": "2026-12-22",
       "allowance": { "en": "60 seconds of AI video clips/month", "ar": "60 ثانية فيديو بالذكاء الاصطناعي في الشهر" },
       "notes": {
         "en": "Personal Google accounts. Resets on the 1st of each month. Separate 50 credits/month for other AI features in Vids.",
@@ -54,7 +54,7 @@
     },
     {
       "id": "luma", "name": "Luma Dream Machine", "url": "https://lumalabs.ai/dream-machine", "category": "gone", "status": "gone",
-      "source": "https://lumalabs.ai/pricing", "checked": "2026-12-04",
+      "source": "https://lumalabs.ai/pricing", "checked": "2026-12-22",
       "allowance": { "en": "—", "ar": "—" },
       "notes": {
         "en": "As of 2026-12-04 the official pricing page lists only paid plans (Plus $30, Pro $90, Ultra $300). Luma mentions trial credits but no free plan.",
@@ -62,26 +62,26 @@
       }
     },
     {
-      "id": "vidu", "name": "Vidu", "url": "https://www.vidu.com", "category": "monthly", "status": "reported",
-      "source": "", "checked": "2026-12-03",
-      "allowance": { "en": "~80 credits/month + off-peak free mode", "ar": "حوالي 80 كريدت في الشهر" },
-      "notes": { "en": "540–720p, watermarked. Users report the daily login bonus was removed.", "ar": "بعلامة مائية. ناس بتقول إن بونص الدخول اليومي اتشال." }
+      "id": "vidu", "name": "Vidu", "url": "https://www.vidu.com", "category": "monthly", "status": "official",
+      "source": "https://www.vidu.com/ai-video-generator", "checked": "2026-12-22",
+      "allowance": { "en": "40 credits/month", "ar": "40 كريدت في الشهر" },
+      "notes": { "en": "Vidu's own pages differ: a May 2026 blog post says 80 a month plus free off-peak generation. Watermarked. Users report the daily login bonus was removed.", "ar": "صفحات Vidu نفسها مختلفة: مدونتهم في مايو 2026 كانت كاتبة 80 في الشهر. بعلامة مائية. ناس بتقول إن بونص الدخول اليومي اتشال." }
     },
     {
       "id": "runway", "name": "Runway", "url": "https://runway.com", "category": "once", "status": "official",
-      "source": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details", "checked": "2026-12-03",
+      "source": "https://runway.com/pricing", "checked": "2026-12-22",
       "allowance": { "en": "125 credits, once", "ar": "125 كريدت مرة واحدة" },
-      "notes": { "en": "No refresh. Does not include Gen-4.5. Watermarked.", "ar": "مش بيتجددوا، ومش بيشتغلوا على Gen-4.5." }
+      "notes": { "en": "No refresh, but they don't expire. Does not include Gen-4.5. Watermarked.", "ar": "مش بيتجددوا، بس مش بيخلصوا بمدة. ومش بيشتغلوا على Gen-4.5." }
     },
     {
       "id": "hailuo", "name": "Hailuo (MiniMax)", "url": "https://hailuoai.video", "category": "once", "status": "reported",
-      "source": "", "checked": "2026-12-03",
+      "source": "", "checked": "2026-12-22",
       "allowance": { "en": "~150–200 welcome credits", "ar": "حوالي 150–200 كريدت ترحيب" },
-      "notes": { "en": "Reported to expire after ~3 days, so use them right away. 720p, watermarked.", "ar": "بيقولوا إنهم بيخلصوا بعد 3 أيام تقريباً، فاستخدمهم على طول." }
+      "notes": { "en": "Hailuo's terms confirm they are one-time and expire 3 days after you get them, but don't give the amount. 720p, watermarked.", "ar": "شروط Hailuo الرسمية بتقول إنهم مرة واحدة وبيخلصوا بعد 3 أيام، بس العدد مش مكتوب. استخدمهم على طول." }
     },
     {
       "id": "higgsfield", "name": "Higgsfield", "url": "https://higgsfield.ai", "category": "once", "status": "official",
-      "source": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include", "checked": "2026-12-03",
+      "source": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include", "checked": "2026-12-22",
       "allowance": { "en": "0 credits/month on the free plan", "ar": "0 كريدت في الشهر على الخطة المجانية" },
       "notes": { "en": "Free generations come from promos (e.g. free tries of new models). Watermark, 1 job at a time.", "ar": "الفيديوهات المجانية بتيجي من العروض، زي تجربة موديل جديد ببلاش." }
     },
@@ -93,7 +93,7 @@
     },
     {
       "id": "wan", "name": "Wan 2.2", "url": "https://github.com/Wan-Video/Wan2.2", "category": "local", "status": "official",
-      "source": "https://github.com/Wan-Video/Wan2.2", "checked": "2026-12-04",
+      "source": "https://github.com/Wan-Video/Wan2.2", "checked": "2026-12-22",
       "allowance": { "en": "Unlimited · 24 GB VRAM (5B model)", "ar": "من غير حدود · 24 جيجا VRAM (موديل 5B)" },
       "notes": {
         "en": "Apache 2.0, truly open. The 5B model runs on a 24 GB card like the RTX 4090; the 14B models need 80 GB. Offload options cut memory use. Easiest via ComfyUI.",
@@ -101,14 +101,17 @@
       }
     },
     {
-      "id": "ltx", "name": "LTX-2.3", "url": "https://github.com/Lightricks/LTX-Video", "category": "local", "status": "reported",
-      "source": "", "checked": "2026-12-03",
-      "allowance": { "en": "Unlimited · 32 GB (distilled)", "ar": "من غير حدود · 32 جيجا" },
-      "notes": { "en": "Free under $10M yearly revenue. Fast, makes audio + video together.", "ar": "ببلاش لو دخلك أقل من 10 مليون دولار في السنة. بيعمل صوت وفيديو مع بعض." }
+      "id": "ltx", "name": "LTX-2.5", "url": "https://github.com/Lightricks/LTX-2", "category": "local", "status": "official",
+      "source": "https://github.com/Lightricks/LTX-2", "checked": "2026-12-22",
+      "allowance": { "en": "Unlimited · free under $10M yearly revenue", "ar": "من غير حدود · ببلاش لو دخلك أقل من 10 مليون دولار في السنة" },
+      "notes": {
+        "en": "LTX-2.5 (released 2026-08-11) is now Lightricks' recommended model; the old LTX-Video repo is legacy. Companies with $10M+ yearly revenue need a paid license. Makes audio + video together. No official minimum VRAM; the download is about 66 GB, and fp8 + offload options cut memory use.",
+        "ar": "LTX-2.5 (نزل يوم 2026-08-11) هو الموديل اللي Lightricks بتنصح بيه دلوقتي، والريبو القديم LTX-Video بقى قديم. الشركات اللي دخلها 10 مليون دولار أو أكتر في السنة لازم تدفع. بيعمل صوت وفيديو مع بعض. مفيش رقم رسمي لأقل VRAM، والتحميل حوالي 66 جيجا، وفيه اختيارات fp8 و offload بتقلل الميموري."
+      }
     },
     {
       "id": "hunyuan", "name": "HunyuanVideo 1.5", "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5", "category": "local", "status": "official",
-      "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5", "checked": "2026-12-04",
+      "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5", "checked": "2026-12-22",
       "allowance": { "en": "Unlimited · 14 GB VRAM (with offloading)", "ar": "من غير حدود · 14 جيجا VRAM (مع الـ offloading)" },
       "notes": {
         "en": "14 GB is the official minimum with model offloading on; more memory runs faster. Custom Tencent license, excludes EU/UK/South Korea. Most cinematic look.",
@@ -122,14 +125,17 @@
       "notes": { "en": "Best free quality. Google lowered the cap in 2026, so numbers vary.", "ar": "أحسن جودة ببلاش." }
     },
     {
-      "id": "leonardo", "name": "Leonardo", "url": "https://leonardo.ai", "category": "images", "status": "reported",
-      "source": "", "checked": "2026-12-03",
-      "allowance": { "en": "150 tokens/day (~18–35 images)", "ar": "150 توكن في اليوم" },
-      "notes": { "en": "No commercial use on free.", "ar": "من غير استخدام تجاري." }
+      "id": "leonardo", "name": "Leonardo", "url": "https://leonardo.ai", "category": "images", "status": "official",
+      "source": "https://intercom.help/leonardo-ai/en/articles/9044700-tokens-faq", "checked": "2026-12-22",
+      "allowance": { "en": "150 tokens/day", "ar": "150 توكن في اليوم" },
+      "notes": {
+        "en": "Tokens reset every 24 hours and unused ones don't carry over. The help page doesn't say whether free images can be used commercially.",
+        "ar": "التوكن بيتجدد كل 24 ساعة، واللي مااستخدمتوش مش بيترحّل. صفحة المساعدة مش بتقول هل ينفع تستخدم الصور تجاري ولا لأ."
+      }
     },
     {
       "id": "bing", "name": "Bing Image Creator", "url": "https://www.bing.com/images/create", "category": "images", "status": "official",
-      "source": "https://www.bing.com/images/create/help", "checked": "2026-12-04",
+      "source": "https://www.bing.com/images/create/help", "checked": "2026-12-22",
       "allowance": { "en": "15 fast/day, then unlimited standard speed", "ar": "15 سريع في اليوم، وبعدها من غير حدود بالسرعة العادية" },
       "notes": {
         "en": "Fast creations refresh every day. Signed-out guests get 10 fast. Lowered from 25 in May 2026.",
@@ -138,7 +144,7 @@
     },
     {
       "id": "ideogram", "name": "Ideogram", "url": "https://ideogram.ai", "category": "gone", "status": "gone",
-      "source": "https://docs.ideogram.ai/quick-start-guide", "checked": "2026-12-04",
+      "source": "https://docs.ideogram.ai/quick-start-guide", "checked": "2026-12-22",
       "allowance": { "en": "—", "ar": "—" },
       "notes": {
         "en": "Since 2026-11-26, new accounts start with zero free credits, whatever the sign-in. Older accounts that already had them keep 30 credits/week, and creator-badge accounts still get weekly credits.",
@@ -159,7 +165,7 @@
     },
     {
       "id": "flux", "name": "FLUX (local)", "url": "https://github.com/black-forest-labs/flux", "category": "images", "status": "official",
-      "source": "https://github.com/black-forest-labs/flux", "checked": "2026-12-03",
+      "source": "https://github.com/black-forest-labs/flux", "checked": "2026-12-22",
       "allowance": { "en": "Unlimited", "ar": "من غير حدود على جهازك" },
       "notes": { "en": "Runs on your GPU. Check the license of the exact model.", "ar": "" }
     },
