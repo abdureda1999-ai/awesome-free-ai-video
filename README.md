@@ -45,6 +45,7 @@ Free tiers change every few weeks. Each row says how sure we are:
 
 | Tool | Free allowance | Good to know | Status |
 |---|---|---|---|
+| [LobbyClip](https://www.lobbyclip.com/) | **One lifetime 3-second, 480p video per eligible Google account** | Two-photo Hotel Lobby-style duo clips for friends, couples and pets. Submit 16:00–10:00 next day, Beijing time (UTC+8), only when generation and capacity are available. A trial is reserved on submission, even for failed or uncertain tasks. No card needed for this trial; more videos, longer durations and 720p require paid credits. Documentation review only; no generation or regional eligibility test. | ✅ [source](https://www.lobbyclip.com/) |
 | [Kling](https://klingai.com) | **Limited-time sign-up credits, amount not published** | The official plans page lists no monthly credits for the free Basic plan and labels daily credits as a subscriber benefit. Blogs still report 66 free credits. Watermarked, no commercial use, no 1080p. | ✅ [source](https://kling.ai/app/membership/membership-plan) |
 | [Runway](https://runway.com) | **125 credits, once** | No refresh, but they don't expire. Does not include Gen-4.5. Watermarked. | ✅ [source](https://runway.com/pricing) |
 | [Hailuo (MiniMax)](https://hailuoai.video) | **~150–200 welcome credits** | Hailuo's terms confirm they are one-time and expire 3 days after you get them, but don't give the amount. 720p, watermarked. | ⚠️ |
