@@ -10,6 +10,7 @@
     { "id": "gone", "icon": "❌", "en": "Not free anymore", "ar": "ماعادش ببلاش" }
   ],
   "tools": [
+    {"id": "lobbyclip", "name": "LobbyClip", "url": "https://www.lobbyclip.com/", "category": "once", "status": "official", "source": "https://www.lobbyclip.com/", "checked": "2026-12-29", "allowance": {"en": "One lifetime 3-second, 480p video per eligible Google account"}, "notes": {"en": "Two-photo Hotel Lobby-style duo clips for friends, couples and pets. Submit 16:00–10:00 next day, Beijing time (UTC+8), only when generation and capacity are available. A trial is reserved on submission, even for failed or uncertain tasks. No card needed for this trial; more videos, longer durations and 720p require paid credits. Documentation review only; no generation or regional eligibility test."}},
     {
       "id": "google-flow", "name": "Google Flow", "url": "https://labs.google/flow", "category": "daily", "status": "official",
       "source": "https://support.google.com/flow/answer/16526234", "checked": "2026-12-22",
