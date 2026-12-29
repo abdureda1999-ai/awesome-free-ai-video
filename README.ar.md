@@ -47,6 +47,7 @@
 
 | الأداة | المجاني | تعرف إيه | الحالة |
 |---|---|---|---|
+| [LobbyClip](https://www.lobbyclip.com/) | **One lifetime 3-second, 480p video per eligible Google account** | Two-photo Hotel Lobby-style duo clips for friends, couples and pets. Submit 16:00–10:00 next day, Beijing time (UTC+8), only when generation and capacity are available. A trial is reserved on submission, even for failed or uncertain tasks. No card needed for this trial; more videos, longer durations and 720p require paid credits. Documentation review only; no generation or regional eligibility test. | ✅ [المصدر](https://www.lobbyclip.com/) |
 | [Kling](https://klingai.com) | **كريدت هدية لفترة محدودة لما تسجل، والعدد مش معلن** | صفحة الباقات الرسمية مش كاتبة كريدت شهري للباقة المجانية، وكاتبة إن الكريدت اليومي للمشتركين. فيه مدونات لسه بتقول 66 كريدت. بعلامة مائية ومن غير استخدام تجاري. | ✅ [المصدر](https://kling.ai/app/membership/membership-plan) |
 | [Runway](https://runway.com) | **125 كريدت مرة واحدة** | مش بيتجددوا، بس مش بيخلصوا بمدة. ومش بيشتغلوا على Gen-4.5. | ✅ [المصدر](https://runway.com/pricing) |
 | [Hailuo (MiniMax)](https://hailuoai.video) | **حوالي 150–200 كريدت ترحيب** | شروط Hailuo الرسمية بتقول إنهم مرة واحدة وبيخلصوا بعد 3 أيام، بس العدد مش مكتوب. استخدمهم على طول. | ⚠️ |
